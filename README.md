@@ -1,2 +1,7 @@
-# demo-taytay-empanadas
-Demo web para Taytay empanadas — diseñada por eterlab.
+# Taytay empanadas
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
